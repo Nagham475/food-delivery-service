@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodieGo | Checkout</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Foodie<span>Go</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">&#9776;</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="checkout.html" aria-current="page">Checkout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <h1>Checkout</h1>
+      <p>Fill in your details and we will get your order on its way.</p>
+    </section>
+
+    <section class="checkout-section">
+      <form id="checkout-form" class="checkout-form" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="field">
+          <label for="address">Delivery address</label>
+          <input type="text" id="address" name="address" required>
+        </div>
+        <div class="field">
+          <label for="payment">Payment method</label>
+          <select id="payment" name="payment" required>
+            <option value="">Choose one</option>
+            <option value="cash">Cash on delivery</option>
+            <option value="card">Credit card</option>
+          </select>
+        </div>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        <button type="submit" class="btn">Place order</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 FoodieGo. Built as a final project.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
